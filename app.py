@@ -12,8 +12,7 @@ st.title("🌱 Global Crop Recommendation Dashboard")
 st.write("Explore crop and soil information from the dataset.")
 
 DATA_PATH = os.path.join(
-    os.path.dirname(__file__),
-    "data",
+    os.path.dirname(__file__)
     "crop_recommendation_geo.csv"
 )
 
